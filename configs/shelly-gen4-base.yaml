@@ -138,9 +138,11 @@ button:
     name: "Factory Reset"
     id: btn_factory_reset
 
-# ships the stock partition table to every build, including adopted/remote builds
-# that have nothing but this repo's URL. removing this breaks every adopted device's
-# next rebuild. see docs/PARTITIONS.md
+# Remote/adopted configs use this URL because they may not have a repository
+# checkout. scripts/build.py supplies a local external_components source for
+# development builds so partitioning and BL0942 resolve from this checkout.
+# Removing the remote source breaks adopted devices' next rebuild; see
+# docs/PARTITIONS.md.
 external_components:
   - source: github://automatous-io/shelly-gen4-esphome@main
     components: [shelly_gen4_partition]

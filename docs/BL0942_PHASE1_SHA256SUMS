@@ -1,0 +1,14 @@
+# SHA256 of locally built Phase 1 artifacts (ESPHome 2026.8.2, project v1.5.2).
+# Build outputs are ignored by Git but remain in this worktree for verification.
+f018430876f6d337878247b577f7fa7c48bfd3a7532d67fc61517c7af9b4163a  configs/.esphome/build/shelly-plug-us-gen4/build/shelly-plug-us-gen4.bin
+1cb13cfac81d2be6646aaff94f006090f309cd01526a531959411565a8ddab32  automatous-io-shelly-plug-us-gen4-esphome-v1.5.2-ota.zip
+e1d58edec095ad93a36b58f2de33f1d2c0b23df2b13fe85df5d123afeb19f239  automatous-io-shelly-plug-us-gen4-esphome-v1.5.2-uart.bin
+e41e58ccd1f82a08aeb1ec66f84a02edc48d5e6edccfafa7aafc641998e9cd8c  configs/.esphome/build/shelly-em-mini-gen4/build/shelly-em-mini-gen4.bin
+3b1d3d4b82465ba83e7d046241387c7058dfa31b81b63663f3d43d66a8dcd42d  automatous-io-shelly-em-mini-gen4-esphome-v1.5.2-ota.zip
+2c3881d78d910bbd53259124f2d78824233b5c8dfd79f187dd6cb682277a2aa8  automatous-io-shelly-em-mini-gen4-esphome-v1.5.2-uart.bin
+543a8c7f44e1d64e737ccafa079ac3662a86d7ab28e5f4a740125cbcef2ae09d  configs/.esphome/build/shelly-1pm-mini-gen4/build/shelly-1pm-mini-gen4.bin
+39c0c9391f93d6cb08a86d1d7a934d31af5f9751888f1a71e40feb12a564108f  automatous-io-shelly-1pm-mini-gen4-esphome-v1.5.2-ota.zip
+020d48cf1cee3d1edcba7e2b6e9f441590a55d33710a13a3ec646156757950c4  automatous-io-shelly-1pm-mini-gen4-esphome-v1.5.2-uart.bin
+e63e4f3ff67eece6e4b6dc143b18108bb8f25cbf27fa5e1987a51208b320db93  configs/.esphome/build/shelly-1pm-gen4/build/shelly-1pm-gen4.bin
+b8446affd55c44687a10fa032d32dfc525f391de418140b4e2eae08b60a396b4  automatous-io-shelly-1pm-gen4-esphome-v1.5.2-ota.zip
+7ac5247b046600167a0d82bf419876fdd09efe56bc4f0132955a486bba3c429e  automatous-io-shelly-1pm-gen4-esphome-v1.5.2-uart.bin

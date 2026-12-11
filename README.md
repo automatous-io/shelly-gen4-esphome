@@ -124,7 +124,7 @@ The detail, the dependencies, and what is actually in the way is in the [Roadmap
 
 ## Documentation
 
-Everything is in [`docs/`](docs/), with build [`scripts/`](scripts/) and the changelog at the repo root. The usual path is [Installing](docs/INSTALL.md), then [First Boot and Adoption](docs/ADOPTION.md); [Building](docs/BUILDING.md) is for compiling it yourself instead of downloading.
+Everything is in [`docs/`](docs/), with build [`scripts/`](scripts/) and the changelog at the repo root. The usual path is [Installing](docs/INSTALL.md), then [First Boot and Adoption](docs/ADOPTION.md); [Building](docs/BUILDING.md) is for compiling it yourself instead of downloading. For updates after conversion, see [Firmware Updates](docs/FW_UPDATE.md).
 
 - [Installing](docs/INSTALL.md) — the web UI path, the slot rule, UART, and backing up stock
 - [First Boot and Adoption](docs/ADOPTION.md) — Wi-Fi setup, what lands in Home Assistant, and the adoption stub

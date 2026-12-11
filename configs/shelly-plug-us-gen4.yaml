@@ -397,6 +397,103 @@ sensor:
       device_class: energy
       state_class: total_increasing
       accuracy_decimals: 3
+    apparent_power:
+      name: "Apparent Power"
+      id: sensor_apparent_power
+      entity_category: diagnostic
+    power_factor:
+      name: "Power Factor"
+      id: sensor_power_factor
+      entity_category: diagnostic
+    nonactive_power:
+      name: "Nonactive Power"
+      id: sensor_nonactive_power
+      entity_category: diagnostic
+    raw_fast_current:
+      name: "Raw Fast Current"
+      id: sensor_raw_fast_current
+      entity_category: diagnostic
+    raw_rms_current:
+      name: "Raw RMS Current"
+      id: sensor_raw_rms_current
+      entity_category: diagnostic
+    raw_rms_voltage:
+      name: "Raw RMS Voltage"
+      id: sensor_raw_rms_voltage
+      entity_category: diagnostic
+    raw_active_power:
+      name: "Raw Active Power"
+      id: sensor_raw_active_power
+      entity_category: diagnostic
+    raw_energy_counter:
+      name: "Raw Energy Counter"
+      id: sensor_raw_energy_counter
+      entity_category: diagnostic
+    raw_frequency:
+      name: "Raw Frequency Register"
+      id: sensor_raw_frequency
+      entity_category: diagnostic
+    raw_status_byte:
+      name: "Raw Status Byte"
+      id: sensor_raw_status_byte
+      entity_category: diagnostic
+    fast_current_ratio:
+      name: "Fast Current Ratio (Experimental)"
+      id: sensor_fast_current_ratio
+      entity_category: diagnostic
+    diagnostics:
+      requests:
+        name: "BL0942 Requests"
+        id: sensor_bl0942_requests
+        entity_category: diagnostic
+      valid_packets:
+        name: "BL0942 Valid Packets"
+        id: sensor_bl0942_valid_packets
+        entity_category: diagnostic
+      checksum_failures:
+        name: "BL0942 Checksum Failures"
+        id: sensor_bl0942_checksum_failures
+        entity_category: diagnostic
+      invalid_headers:
+        name: "BL0942 Invalid Headers"
+        id: sensor_bl0942_invalid_headers
+        entity_category: diagnostic
+      partial_timeouts:
+        name: "BL0942 Partial Timeouts"
+        id: sensor_bl0942_partial_timeouts
+        entity_category: diagnostic
+      missing_response_timeouts:
+        name: "BL0942 Missing Response Timeouts"
+        id: sensor_bl0942_missing_timeouts
+        entity_category: diagnostic
+      discarded_rx_bytes:
+        name: "BL0942 Discarded RX Bytes"
+        id: sensor_bl0942_discarded_rx_bytes
+        entity_category: diagnostic
+      inconsistencies:
+        name: "BL0942 Measurement Inconsistencies"
+        id: sensor_bl0942_inconsistencies
+        entity_category: diagnostic
+      last_valid_age:
+        name: "BL0942 Time Since Valid Measurement"
+        id: sensor_bl0942_last_valid_age
+        entity_category: diagnostic
+      valid_packet_rate:
+        name: "BL0942 Valid Packet Rate"
+        id: sensor_bl0942_valid_packet_rate
+        entity_category: diagnostic
+      measurement_valid:
+        name: "BL0942 Measurement Valid"
+        id: binary_sensor_bl0942_measurement_valid
+        entity_category: diagnostic
+      last_energy_pulse_reverse:
+        name: "BL0942 Last Energy Pulse Reverse"
+        id: binary_sensor_bl0942_last_energy_pulse_reverse
+        entity_category: diagnostic
+      anti_creep:
+        name: "BL0942 Active Power Anti-creep"
+        id: binary_sensor_bl0942_anti_creep
+        entity_category: diagnostic
 
   # no NTC was found on this board, so Overheating reads the ESP32-C6's own temperature.
   # it checks every 10 s reading; Home Assistant still gets one a minute.

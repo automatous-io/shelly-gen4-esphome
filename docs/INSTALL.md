@@ -6,6 +6,11 @@ Two ways in. The stock web UI takes one zip over your existing network and needs
 
 Download both artifacts from the [latest release](../../../releases/latest): `automatous-io-<model>-esphome-vX.Y.Z-ota.zip` for the stock web UI, `-uart.bin` for esptool over UART. Check your download against the release's `SHA256SUMS`. [Building](BUILDING.md) produces the same two files if you would rather compile them.
 
+These are stock conversion and full-flash recovery paths. After the device is
+running ESPHome, use the raw application image and the native OTA procedure in
+[Firmware Updates](FW_UPDATE.md); do not upload the stock-installer ZIP to the
+local ESPHome `/update` form.
+
 ## Contents
 
 - [Stock web UI](#stock-web-ui)
@@ -53,4 +58,5 @@ A restored backup returns the device to a fully functional factory state includi
 - [README](../README.md) — project overview and supported devices
 - [First Boot and Adoption](ADOPTION.md) — Wi-Fi setup, Home Assistant, and the adoption stub
 - [Building](BUILDING.md) — producing the zip and the UART binary
+- [Firmware Updates](FW_UPDATE.md) — choosing the update method for the currently running firmware
 - [The Partition System](PARTITIONS.md) — the stock flash layout and the web UI slot rule
